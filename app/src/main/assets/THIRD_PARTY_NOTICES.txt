@@ -1,0 +1,13 @@
+This app includes source code from:
+
+1) LibADB Android  - https://github.com/MuntashirAkon/libadb-android
+   Copyright (c) Muntashir Al-Islam. Used under the Apache License 2.0
+   (dual-licensed GPL-3.0-or-later OR Apache-2.0; Apache-2.0 elected).
+   Modified: BouncyCastle replaced by the platform JCA (HKDF, AES-GCM, Base64); AdbConnection.open() waits on
+   stream state with a timeout.
+
+2) spake2-java - https://github.com/MuntashirAkon/spake2-java  (pure-Java module)
+   Copyright (c) Muntashir Al-Islam and contributors. GNU LGPL v3.
+   Unmodified source is located under io/github/muntashirakon/crypto in this app's
+   source distribution; it may be replaced by a compatible version.
+   Modified: removed debug prints that wrote private key material to stdout/logcat.

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GSMGW Gateway</string>
+    <string name="start">شروع</string>
+    <string name="stop">توقف</string>
+    <string name="copy_log">کپی گزارش</string>
+    <string name="copied">گزارش کپی شد</string>
+    <string name="gw_running">گیت‌وی روشن است</string>
+    <string name="gw_stopped">گیت‌وی خاموش است</string>
+    <string name="gw_working">در حال آماده‌سازی…</string>
+    <string name="domain_label">آدرس Domain در Groundwire</string>
+    <string name="no_network">شبکه‌ی محلی پیدا نشد (وای‌فای یا هاتسپات را روشن کن)</string>
+    <string name="engine_ready">موتور: آماده — شروع دوباره به وای‌فای نیاز ندارد</string>
+    <string name="engine_off">موتور: خاموش — برای اولین شروع بعد از هر ری‌استارت، وای‌فای لازم است</string>
+
+    <string name="step_wifi_title">این گوشی را یک بار به وای‌فای وصل کن</string>
+    <string name="step_wifi">اندروید فقط وقتی گوشی به یک وای‌فای وصل باشد اجازه‌ی روشن شدن موتور را می‌دهد؛ هاتسپات خود این گوشی کافی نیست.\n\n۱. هاتسپات آیفون (یا هر وای‌فای دیگر) را روشن کن و این گوشی را به آن وصل کن.\n۲. دکمه‌ی «شروع» را بزن.\n۳. وقتی گیت‌وی روشن شد، اگر خواستی به هاتسپات اندروید برگرد؛ موتور روشن می‌ماند.</string>
+    <string name="open_wifi">باز کردن تنظیمات وای‌فای</string>
+
+    <string name="step_dev_title">گزینه‌های توسعه‌دهنده را فعال کن</string>
+    <string name="step_dev">در صفحه‌ای که باز می‌شود به Software information برو و هفت بار روی Build number بزن. بعد برگرد و «شروع» را بزن.</string>
+    <string name="open_about">باز کردن About phone</string>
+
+    <string name="step_wd_title">Wireless debugging را روشن کن</string>
+    <string name="step_wd">در Developer options گزینه‌ی Wireless debugging را روشن کن. اگر اندروید برای این شبکه اجازه خواست، «Always allow on this network» را تیک بزن و Allow را بزن. بعد برگرد و «شروع» را بزن.</string>
+    <string name="open_dev">باز کردن Developer options</string>
+
+    <string name="step_pair_title">جفت‌سازی (فقط یک بار)</string>
+    <string name="step_pair">۱. دکمه‌ی زیر را بزن و وارد Wireless debugging شو (اگر خاموش است روشنش کن).\n۲. روی «Pair device with pairing code» بزن؛ اندروید یک کد ۶ رقمی نشان می‌دهد.\n۳. آن صفحه را نبند. نوار اعلان را پایین بکش و کد را در اعلان GSMGW وارد کن.\n\nاگر از آن صفحه خارج شوی کد باطل می‌شود. کادر زیر فقط برای حالت دو‌صفحه‌ای (Split screen) است.</string>
+    <string name="code_hint">کد ۶ رقمی</string>
+    <string name="send_code">ثبت کد</string>
+
+    <string name="step_failed_title">موتور روشن نشد</string>
+    <string name="step_failed">گزارش کامل پایین صفحه است. «کپی گزارش» را بزن و متن را بفرست.</string>
+
+    <string name="pair_channel">راه‌اندازی</string>
+    <string name="pair_notif_title">جفت‌سازی GSMGW</string>
+    <string name="pair_wait">در Wireless debugging روی «Pair device with pairing code» بزن</string>
+    <string name="pair_found">کد ۶ رقمی را همین‌جا وارد کن</string>
+    <string name="pair_enter">وارد کردن کد</string>
+    <string name="pair_cancel">لغو</string>
+    <string name="pair_len">کد باید ۶ رقم باشد؛ دوباره وارد کن</string>
+    <string name="pair_no_dialog">صفحه‌ی «Pair device with pairing code» باز نیست؛ بازش کن و کد جدید را وارد کن</string>
+    <string name="pair_busy">در حال جفت‌سازی…</string>
+    <string name="pair_ok">جفت شد ✓ در حال روشن کردن گیت‌وی…</string>
+    <string name="pair_done">گیت‌وی روشن شد ✓</string>
+    <string name="pair_continue">جفت شد ✓ برای ادامه برنامه را باز کن</string>
+    <string name="pair_wrong">جفت‌سازی نشد؛ کد را دوباره وارد کن یا یک کد جدید بگیر</string>
+    <string name="notif_attention_title">گیت‌وی خاموش است</string>
+    <string name="notif_attention_text">برای روشن شدن گیت‌وی یک مرحله لازم است. برنامه را باز کن و «شروع» را بزن.</string>
+</resources>
